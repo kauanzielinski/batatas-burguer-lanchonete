@@ -1,0 +1,8 @@
+/* Base mínima do React; o visual principal fica em app.css. */
+html, body, #root, #react-root {
+  min-height: 100%;
+}
+
+#react-root {
+  display: contents;
+}
